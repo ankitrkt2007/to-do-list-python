@@ -1,0 +1,12 @@
+[
+    {
+        "task": "Finish Python project",
+        "deadline": "2025-07-25",
+        "completed": false
+    },
+    {
+        "task": "Study for math test",
+        "deadline": "2025-07-23",
+        "completed": true
+    }
+]
